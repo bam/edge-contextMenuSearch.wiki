@@ -7,7 +7,9 @@ Though extension still has additional features. So maybe it will be useful and c
 - Using multiple providers simultaneously
 - Using manually added search providers or services (StackOverflow, MDN, Flikr, Twitter etc.)
 - Detects selected URL and adds context menu to open link in new tab
-- Silent opening tab
+- Silent opening tab  
+
+[More details](https://github.com/bam/edge-contextMenuSearch/wiki/Features)
 # Demo
 (slightly outdated screencast, but you can see main feature)  
 
