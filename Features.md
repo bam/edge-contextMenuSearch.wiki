@@ -1,7 +1,9 @@
 ### Main feature
 Adds a context menu item. See the [demo](https://github.com/bam/edge-contextMenuSearch/wiki#demo) at Home page.
 ### Multiple providers
-You can setup multiple providers. Either in browser action button or at extension's options page. In the context menu will be added multiple items to search with each selected provider. (Add image)
+You can setup multiple providers. Either in browser action button or at extension's options page. In the context menu will be added multiple items to search with each selected provider.
+
+![multisearch demo gif](https://github.com/bam/edge-contextMenuSearch/blob/dev/release/multisearch.gif)
 ### Manual add provider
 Open extension's option page and go to _Add custom provider_ section.  
 Example:
