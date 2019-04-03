@@ -1,5 +1,6 @@
 # Overview
 Search'in is an extension for Edge browser.  
+### [Official free download from Microsoft Store](https://www.microsoft.com/store/apps/9NZ9THH1RS1X?cid=githubWiki)
 First version has been created when this feature wasn't in browser. Now the last version Edge provides context menu item with default search engine which can be configured in Settings.  
 Though extension still has additional features. So maybe it will be useful and can help you to be more productive at your work.
 # Features
